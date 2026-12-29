@@ -9,6 +9,7 @@ import '../app_state.dart';
 import '../book.dart';
 import '../native.dart';
 import '../text.dart';
+import '../stow_links.dart';
 
 /// Shows *italic* and **bold** as such while typing, and underlines misspelled words.
 class ManuscriptController extends TextEditingController {
@@ -388,6 +389,15 @@ class _EditorState extends State<Editor> {
                     onPressed: () {
                       field.hideToolbar();
                       _lookUp();
+                    }),
+              if (!_text.selection.isCollapsed && hasStowApp('Findstow'))
+                ContextMenuButtonItem(
+                    label: 'Find in Findstow',
+                    onPressed: () async {
+                      field.hideToolbar();
+                      final problem = await findEverywhere(
+                          _text.selection.textInside(_text.text));
+                      if (problem != null) state.report(problem);
                     }),
             ]);
     if (range == null) return bar();
