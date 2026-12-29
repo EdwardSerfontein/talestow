@@ -51,6 +51,10 @@ and a manuscript ready to send. No account and no internet needed. One of the St
   runs on this computer, only when you ask, and never sees or changes your story. It is small
   and can be wrong. Set it up in Libstow first.
 
+**With the other Stow apps** (new in 1.3)
+- Select words, right-click and choose **Find in Findstow** to search everything you keep.
+- [Homestow](https://github.com/EdwardSerfontein/homestow) can gather a book's scenes and pins in a project with articles, pages and podcasts.
+
 **Dictate** (new in 1.2)
 - **Ctrl+D** writes down what you say, at the cursor, offline. The words appear when you
   pause. Say "new paragraph", "open quote" and "close quote".
